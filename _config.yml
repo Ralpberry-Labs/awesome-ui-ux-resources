@@ -1,0 +1,6 @@
+title: "Awesome UI/UX Design Resources: Courses, Books, Tools and Inspiration (2027)"
+description: "Curated UI/UX design resources: free and paid courses, books, Figma and Penpot tools, accessibility guides, typography and color tools, inspiration galleries, UX research tools, communities, and a 6-stage learning roadmap."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

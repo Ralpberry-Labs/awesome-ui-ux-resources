@@ -192,6 +192,7 @@ AI tools are changing fast; treat them as idea generators and first drafts, and 
 | [Google Stitch](https://stitch.withgoogle.com/) | generates UI designs and front-end code from prompts or images | free to try (Google Labs) |
 | [v0](https://v0.app/) | generates React/Tailwind UIs from prompts | freemium |
 | [Uizard](https://uizard.io/) | AI wireframes and screenshot-to-mockup | freemium |
+| [Kite (kite.new)](https://kite.new/) | agent-first design canvas shared by people and AI agents, with a hosted MCP server | freemium |
 
 ## UX research and testing tools
 
